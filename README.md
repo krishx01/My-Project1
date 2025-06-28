@@ -1,25 +1,34 @@
-# Apsche_cleantech
-CleanTech
-CleanTech: Transforming Waste Management with Transfer Learning
+# CleanTech
+# CleanTech: Transforming Waste Management with Transfer Learning
 
-CleanTech is a deep learning-based web application designed to automate waste classification using transfer learning. It classifies images into three categories: Biodegradable, Recyclable, and Trash, supporting better waste segregation and sustainable waste management.
-🧠 Project Overview
+CleanTech is a deep learning-based web application designed to automate waste classification using transfer learning. It classifies images into three categories: **Biodegradable**, **Recyclable**, and **Trash**, supporting better waste segregation and sustainable waste management.
 
-    🔍 Goal: Classify waste images in real-time to assist in efficient urban waste handling.
-    🧰 Model: Pre-trained VGG16 model fine-tuned with custom classification layers.
-    🌐 Web Interface: Built using Flask with a simple HTML frontend.
+## 🧠 Project Overview
 
-📁 Project Structure
+- 🔍 **Goal**: Classify waste images in real-time to assist in efficient urban waste handling.
+- 🧰 **Model**: Pre-trained VGG16 model fine-tuned with custom classification layers.
+- 🌐 **Web Interface**: Built using Flask with a simple HTML frontend.
 
-w_flask/ ├── app.py # Flask backend script ├── vgg16.keras # Saved model (fine-tuned VGG16) ├── templates/ │ ├── index.html # File upload form │ └── result.html # Display prediction ├── static/uploads/ # Uploaded images storage ├── train_model.ipynb # Jupyter Notebook for training the model
-⚙️ Setup Instructions
-Prerequisites
+## 📁 Project Structure
 
-    Python 3.x
-    pip or conda for managing packages
+w_flask/
+├── app.py # Flask backend script
+├── vgg16.keras # Saved model (fine-tuned VGG16)
+├── templates/
+│ ├── index.html # File upload form
+│ └── result.html # Display prediction
+├── static/uploads/ # Uploaded images storage
+├── train_model.ipynb # Jupyter Notebook for training the model
 
-Install Dependencies
 
+## ⚙️ Setup Instructions
+
+### Prerequisites
+- Python 3.x
+- pip or conda for managing packages
+
+### Install Dependencies
+```bash
 pip install tensorflow flask numpy matplotlib
 
 Run the Application
@@ -59,4 +68,3 @@ Then open your browser at http://127.0.0.1:5000/
     Deploy on cloud/edge devices
 
     Add mobile support
-
